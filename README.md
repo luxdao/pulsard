@@ -1,5 +1,7 @@
 # pulsard
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/pulsard&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/pulsard&ref=main&action=edit)
+
 The offline threshold ML-DSA (FIPS-204) signer for the Lux Quasar **Pulsar**
 finality lane. It implements `warp.PulsarThresholdSigner`: a `Signer` turns a
 32-byte subject into one `warp.PulsarEvidence` carrying a single, standard
