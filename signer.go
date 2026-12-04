@@ -15,7 +15,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/warp"
+	"lux.network/warp"
 )
 
 // ErrReleaseGate wraps a release-gate rejection: the engine returned a signature

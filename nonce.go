@@ -18,7 +18,7 @@ import (
 	"errors"
 	"slices"
 
-	"github.com/luxfi/warp"
+	"lux.network/warp"
 )
 
 // ErrNoncePoolEmpty is returned by SelectCanonical when no unconsumed nonce

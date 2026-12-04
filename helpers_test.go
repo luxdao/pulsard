@@ -6,9 +6,9 @@ package pulsard_test
 import (
 	"testing"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/pulsard"
-	"github.com/luxfi/warp"
+	"lux.network/ids"
+	"lux.network/pulsard"
+	"lux.network/warp"
 )
 
 // testID builds a deterministic ids.ID from a label (left-aligned, zero-padded).

@@ -23,9 +23,9 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/pulsard"
-	"github.com/luxfi/warp"
+	"lux.network/ids"
+	"lux.network/pulsard"
+	"lux.network/warp"
 )
 
 func main() {

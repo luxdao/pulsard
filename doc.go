@@ -3,7 +3,7 @@
 
 // Package pulsard is the OFFLINE threshold ML-DSA (FIPS-204) signer service for
 // the Lux Quasar "Pulsar" finality lane. It implements warp.PulsarThresholdSigner
-// (github.com/luxfi/warp): a [Signer] drives a signing session over a 32-byte
+// (lux.network/warp): a [Signer] drives a signing session over a 32-byte
 // subject and emits ONE warp.PulsarEvidence carrying a single, standard
 // FIPS-204 ML-DSA-65 signature. The chain verifies that evidence with
 // warp.VerifyPulsar — a plain mldsa65.Verify under a group public key. None of
@@ -21,7 +21,7 @@
 // This package is scrupulously honest about what is real:
 //
 //   - REAL: the service shape (warp.PulsarThresholdSigner), the FIPS-204
-//     ML-DSA-65 primitives (github.com/luxfi/crypto, the SAME library warp
+//     ML-DSA-65 primitives (lux.network/crypto, the SAME library warp
 //     verifies with, so sign/verify interoperate by construction), the key-era
 //     /group-public-key records (warp.PulsarKeyEra, reused not re-declared),
 //     session/nonce plumbing, the typed protocol round messages and the phase

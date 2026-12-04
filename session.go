@@ -14,7 +14,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/warp"
+	"lux.network/warp"
 )
 
 var (

@@ -13,9 +13,9 @@ import (
 	"bytes"
 	"testing"
 
-	mldsa65 "github.com/luxfi/crypto/pq/mldsa/mldsa65"
-	"github.com/luxfi/pulsard"
-	"github.com/luxfi/warp"
+	mldsa65 "lux.network/crypto/pq/mldsa/mldsa65"
+	"lux.network/pulsard"
+	"lux.network/warp"
 )
 
 // TestReferenceDealer_VerifiesUnderWarp is THE proof: a group ML-DSA-65 keypair

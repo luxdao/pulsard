@@ -183,14 +183,14 @@ key-era records, release gate) as working, tested code, and the threshold
 \section{The engine contract (review gate)}
 
 A concrete dealerless engine (the natural candidate is the
-\texttt{github.com/luxfi/pulsar} reference, which already emits CIRCL-compatible
+\texttt{lux.network/pulsar} reference, which already emits CIRCL-compatible
 FIPS-204 signatures) may be registered behind the SPI \emph{only} after all of
 the following are established and reviewed.
 
 \begin{contract}[Interop]
 The engine's output $\sigma$ satisfies
 \(\Verify(\mathsf{pk}_{\text{group}}, \subj, \ctx, \sigma)=\mathsf{true}\) under
-\texttt{github.com/luxfi/crypto/pq/mldsa/mldsa65} with
+\texttt{lux.network/crypto/pq/mldsa/mldsa65} with
 \(\ctx=\texttt{LaneContext}\), for the \emph{same} resolved
 \(\mathsf{pk}_{\text{group}}\) bytes the chain resolves. This is mechanically
 enforced by \texttt{ReleaseGate}; it must also be proven for the engine's own
@@ -236,7 +236,7 @@ the dealerless threshold crypto is pending review.
   Non-Cryptographic Fault-Tolerant Distributed Computation}, STOC 1988 (BGW).
   \item Gennaro, Jarecki, Krawczyk, Rabin, \emph{Secure Distributed Key
   Generation for Discrete-Log Based Cryptosystems}, EUROCRYPT 1999.
-  \item \texttt{github.com/luxfi/pulsar} --- the TALUS reference implementation
+  \item \texttt{lux.network/pulsar} --- the TALUS reference implementation
   (BCC/CEF/CSCP), and its \texttt{BLOCKERS.md}/\texttt{AUDIT-2026-06.md}.
 \end{itemize}
 

@@ -10,8 +10,8 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/luxfi/pulsard"
-	"github.com/luxfi/warp"
+	"lux.network/pulsard"
+	"lux.network/warp"
 )
 
 // validEra returns a well-formed era (real group key) WITHOUT a usable engine

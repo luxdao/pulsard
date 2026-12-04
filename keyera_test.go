@@ -10,9 +10,9 @@ import (
 	"errors"
 	"testing"
 
-	mldsa65 "github.com/luxfi/crypto/pq/mldsa/mldsa65"
-	"github.com/luxfi/pulsard"
-	"github.com/luxfi/warp"
+	mldsa65 "lux.network/crypto/pq/mldsa/mldsa65"
+	"lux.network/pulsard"
+	"lux.network/warp"
 )
 
 // TestNewKeyEra_RejectsMalformedKey asserts a non-ML-DSA-65 public key is

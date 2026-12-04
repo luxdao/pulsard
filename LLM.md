@@ -1,6 +1,6 @@
 # pulsard — canonical knowledge
 
-`github.com/luxfi/pulsard` — offline threshold ML-DSA (FIPS-204) signer for the
+`lux.network/pulsard` — offline threshold ML-DSA (FIPS-204) signer for the
 Quasar **Pulsar** lane. Implements `warp.PulsarThresholdSigner`; emits
 `warp.PulsarEvidence` (one standard ML-DSA-65 sig) verified by
 `warp.VerifyPulsar`. Pinned: warp v1.23.0, crypto v1.19.17 (matches warp's pin
@@ -12,7 +12,7 @@ breaks FROST-additive). The dealerless path is research-grade TALUS
 (arXiv:2603.22109). We DO NOT ship fake threshold math.
 
 ## What is real vs stub vs reference
-- REAL: service shape (`signer.go`), FIPS-204 primitives (via `luxfi/crypto`),
+- REAL: service shape (`signer.go`), FIPS-204 primitives (via `lux.network/crypto`),
   key-era records (reuse `warp.PulsarKeyEra`, never re-declared) + `KeyEraStore`
   resolver (`keyera.go`), session/nonce plumbing (`nonce.go`), typed round
   messages + phase state machine (`protocol.go`/`session.go`), mandatory release
@@ -33,8 +33,8 @@ breaks FROST-additive). The dealerless path is research-grade TALUS
   key-changing reshare is rejected (`Signer.Reshare`).
 - Suite is always `warp.SuitePulsarThresholdMLDSA65` ("Lux-Pulsar-TALUS-MLDSA65").
 
-## Why luxfi/pulsar is NOT wired
-`github.com/luxfi/pulsar` has a real circl-based TALUS engine BUT: keygen is
+## Why lux.network/pulsar is NOT wired
+`lux.network/pulsar` has a real circl-based TALUS engine BUT: keygen is
 trusted-dealer, CSCP is semi-honest, and talus.go admits transcript
 distinguishability. Wiring it as "dealerless" would overclaim. It is documented
 as the candidate engine behind the SPI; registration is gated on the 5 contracts
@@ -42,6 +42,6 @@ in docs/talus-design.tex §7 (interop / dealerless keygen / malicious CSCP /
 dual-PQ key independence / bounded distribution caveat).
 
 ## Build/test
-`SDKROOT="$(xcrun --show-sdk-path)" GOWORK=off GOFLAGS=-mod=mod GOPRIVATE=github.com/luxfi/* go test ./...`
+`SDKROOT="$(xcrun --show-sdk-path)" GOWORK=off GOFLAGS=-mod=mod GOPRIVATE=lux.network/* go test ./...`
 (23 tests, race-clean. The `ld: warning … luxcpp/install/lib` is a transitive
-luxfi/accel C++ search-path warning via warp, not a pulsard error.)
+lux.network/accel C++ search-path warning via warp, not a pulsard error.)

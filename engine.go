@@ -17,7 +17,7 @@
 //     engine that holds the group secret in one process. It proves the verify
 //     path end-to-end and nothing more.
 //
-//   - The concrete dealerless TALUS engine (github.com/luxfi/pulsar) is NOT
+//   - The concrete dealerless TALUS engine (lux.network/pulsar) is NOT
 //     registered here on purpose: its keygen is currently trusted-dealer and its
 //     secure-comparison layer is semi-honest, so wiring it as "dealerless" would
 //     overclaim. docs/talus-design.tex states the exact interop+trust contract
@@ -28,7 +28,7 @@ package pulsard
 import (
 	"errors"
 
-	"github.com/luxfi/warp"
+	"lux.network/warp"
 )
 
 // ErrThresholdMLDSAUnimplemented is returned by the default engine for every

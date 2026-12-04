@@ -24,9 +24,9 @@ import (
 	"errors"
 	"io"
 
-	mldsa65 "github.com/luxfi/crypto/pq/mldsa/mldsa65"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/warp"
+	mldsa65 "lux.network/crypto/pq/mldsa/mldsa65"
+	"lux.network/ids"
+	"lux.network/warp"
 )
 
 // ReferenceKeygenMode is the KeyEra.KeygenMode tag stamped on eras produced by

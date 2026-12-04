@@ -12,7 +12,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/luxfi/pulsard"
+	"lux.network/pulsard"
 )
 
 func newSession(t *testing.T, committee pulsard.Committee) *pulsard.Session {
